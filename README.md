@@ -1,11 +1,12 @@
 # Laravel AI Search
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/siberfx/laravel-ai-search.svg?style=flat-square)](https://packagist.org/packages/siberfx/laravel-ai-search)
-[![Total Downloads](https://img.shields.io/packagist/dt/siberfx/laravel-ai-search.svg?style=flat-square)](https://packagist.org/packages/siberfx/laravel-ai-search)
-[![PHP Version](https://img.shields.io/packagist/php-v/siberfx/laravel-ai-search.svg?style=flat-square)](https://packagist.org/packages/siberfx/laravel-ai-search)
+[![Packagist Version](https://img.shields.io/packagist/v/siberfx/laravel-ai-search?style=flat-square&label=packagist)](https://packagist.org/packages/siberfx/laravel-ai-search)
+[![GitHub Release](https://img.shields.io/github/v/release/siberfx/laravel-ai-search?style=flat-square&label=release)](https://github.com/siberfx/laravel-ai-search/releases)
+[![Total Downloads](https://img.shields.io/packagist/dt/siberfx/laravel-ai-search?style=flat-square)](https://packagist.org/packages/siberfx/laravel-ai-search)
+[![PHP](https://img.shields.io/badge/PHP-8.4%2B-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net)
 [![Laravel](https://img.shields.io/badge/Laravel-13.x-FF2D20?style=flat-square&logo=laravel&logoColor=white)](https://laravel.com)
 [![Tests](https://img.shields.io/github/actions/workflow/status/siberfx/laravel-ai-search/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/siberfx/laravel-ai-search/actions/workflows/tests.yml)
-[![License](https://img.shields.io/packagist/l/siberfx/laravel-ai-search.svg?style=flat-square)](LICENSE.md)
+[![License](https://img.shields.io/github/license/siberfx/laravel-ai-search?style=flat-square)](LICENSE.md)
 
 **Technical SEO and AI-search readiness for Laravel.** Publish a clean `robots.txt`, an XML sitemap, an [llms.txt](https://llmstxt.org) index, an optional `llms-full.txt`, and valid Schema.org JSON-LD, all generated from the public content you choose to expose.
 
