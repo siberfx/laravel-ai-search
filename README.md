@@ -1,8 +1,8 @@
 # Laravel AI Search
 
-[![Packagist Version](https://img.shields.io/packagist/v/siberfx/laravel-ai-search?style=flat-square&label=packagist)](https://packagist.org/packages/siberfx/laravel-ai-search)
-[![GitHub Release](https://img.shields.io/github/v/release/siberfx/laravel-ai-search?style=flat-square&label=release)](https://github.com/siberfx/laravel-ai-search/releases)
-[![Total Downloads](https://img.shields.io/packagist/dt/siberfx/laravel-ai-search?style=flat-square)](https://packagist.org/packages/siberfx/laravel-ai-search)
+[![Packagist Version](https://img.shields.io/packagist/v/siberfx/laravel-ai-search?style=flat-square&label=packagist&cacheSeconds=300)](https://packagist.org/packages/siberfx/laravel-ai-search)
+[![GitHub Release](https://img.shields.io/github/v/release/siberfx/laravel-ai-search?style=flat-square&label=release&cacheSeconds=300)](https://github.com/siberfx/laravel-ai-search/releases)
+[![Total Downloads](https://img.shields.io/packagist/dt/siberfx/laravel-ai-search?style=flat-square&cacheSeconds=300)](https://packagist.org/packages/siberfx/laravel-ai-search)
 [![PHP](https://img.shields.io/badge/PHP-8.4%2B-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net)
 [![Laravel](https://img.shields.io/badge/Laravel-13.x-FF2D20?style=flat-square&logo=laravel&logoColor=white)](https://laravel.com)
 [![Tests](https://img.shields.io/github/actions/workflow/status/siberfx/laravel-ai-search/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/siberfx/laravel-ai-search/actions/workflows/tests.yml)
