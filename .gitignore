@@ -1,0 +1,37 @@
+# Dependencies (install with composer)
+/vendor/
+
+# Lock file: this is a library, so consumers resolve their own versions
+/composer.lock
+
+# Test and analysis caches
+/.phpunit.cache/
+/.phpunit.result.cache
+/.pest/
+/.phpstan.cache/
+/.php-cs-fixer.cache
+/.php_cs.cache
+/coverage/
+/build/
+/coverage.xml
+/clover.xml
+
+# Local environment and secrets
+/.env
+/.env.*
+!/.env.example
+/auth.json
+
+# Editors and IDEs
+/.idea/
+/.vscode/
+*.swp
+*.swo
+*~
+/.fleet/
+/.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

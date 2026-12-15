@@ -1,0 +1,63 @@
+{
+    "name": "siberfx/laravel-ai-search",
+    "description": "Technical SEO and AI-search readiness for Laravel: robots.txt, XML sitemap, llms.txt, llms-full.txt, Schema.org JSON-LD and metadata helpers.",
+    "keywords": ["laravel", "seo", "sitemap", "robots", "llms", "llms.txt", "json-ld", "schema.org", "aeo", "geo"],
+    "homepage": "https://github.com/siberfx/laravel-ai-search",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Selim Gormus",
+            "email": "info@siberfx.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "illuminate/cache": "^13.0",
+        "illuminate/console": "^13.0",
+        "illuminate/contracts": "^13.0",
+        "illuminate/http": "^13.0",
+        "illuminate/routing": "^13.0",
+        "illuminate/support": "^13.0"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.0",
+        "laravel/pint": "^1.0",
+        "orchestra/testbench": "^11.0",
+        "pestphp/pest": "^4.0",
+        "pestphp/pest-plugin-laravel": "^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Siberfx\\AiSearch\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Siberfx\\AiSearch\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "pest",
+        "analyse": "phpstan analyse --memory-limit=1G",
+        "format": "pint"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Siberfx\\AiSearch\\AiSearchServiceProvider"
+            ],
+            "aliases": {
+                "AiSearch": "Siberfx\\AiSearch\\Facades\\AiSearch"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
