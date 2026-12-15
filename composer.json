@@ -1,6 +1,6 @@
 {
     "name": "siberfx/laravel-ai-search",
-    "description": "Technical SEO and AI-search readiness for Laravel: robots.txt, XML sitemap, llms.txt, llms-full.txt, Schema.org JSON-LD and metadata helpers.",
+    "description": "Laravel package for AI search readiness: generates robots.txt, XML sitemaps, llms.txt, llms-full.txt, Schema.org JSON-LD and metadata, publishing only public, indexable content.",
     "keywords": ["laravel", "seo", "sitemap", "robots", "llms", "llms.txt", "json-ld", "schema.org", "aeo", "geo"],
     "homepage": "https://github.com/siberfx/laravel-ai-search",
     "license": "MIT",
