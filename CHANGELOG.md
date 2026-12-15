@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented here. This project follows [Semantic Versioning](https://semver.org).
 
-## Unreleased
+## [1.0.0] - 2026-12-15
 
 ### Added
 - Package foundation: service provider with auto-discovery, `AiSearch` facade, publishable configuration.
